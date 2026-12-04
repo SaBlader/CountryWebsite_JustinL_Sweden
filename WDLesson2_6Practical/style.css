@@ -14,24 +14,28 @@ html {
     padding: 5px;
     margin: 10px;
     text-align: center;
-}
 
-#left {
+}
+#middlediv {
+    display: flex;
+}
+#left img {
     flex: 4;
 }
 #right {
     flex: 6;
     text-align: center;
-    background-color: white;
+    background-image: url(https://d2j2uxe7jasn0r.cloudfront.net/thumbnails/image/rDtN98Qoishumwih/yellow-glow-background_MJfkTd5__thumb.jpg);
 }
 #footer {
-    background-color: yellow;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6uEioSdaYZmL4MoaoibURO5Z3ng_S2JU4kZ-VsVgGoYPo-SzZ4dc5j8zR&s=10);
     text-decoration-color: aqua;
     font-size: 25px;
     font-weight: bold;
-    padding: 9px;
+    padding: 10px;
 }
 #title {
     background-color: skyblue;
     padding: 9px;
+    background-image: url(https://www.shutterstock.com/image-photo/textured-purple-background-subtle-gradient-260nw-2697588251.jpg);
 }
