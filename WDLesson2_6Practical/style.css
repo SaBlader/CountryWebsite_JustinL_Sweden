@@ -19,23 +19,86 @@ html {
 #middlediv {
     display: flex;
 }
-#left img {
+#left {
     flex: 4;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfTAzVP1IUHRK-r8KoLlOjH7A2KvvKGRPGEefVos9WkKopEMNyLNhN2yI&s=10");
+    background-size: cover;
+    margin: 9px;
 }
 #right {
-    flex: 6;
+    flex: 3;
     text-align: center;
-    background-image: url(https://d2j2uxe7jasn0r.cloudfront.net/thumbnails/image/rDtN98Qoishumwih/yellow-glow-background_MJfkTd5__thumb.jpg);
+    background-image: url("https://d2j2uxe7jasn0r.cloudfront.net/thumbnails/image/rDtN98Qoishumwih/yellow-glow-background_MJfkTd5__thumb.jpg");
+    margin: 9px;
+    background-size: cover;
 }
 #footer {
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6uEioSdaYZmL4MoaoibURO5Z3ng_S2JU4kZ-VsVgGoYPo-SzZ4dc5j8zR&s=10);
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6uEioSdaYZmL4MoaoibURO5Z3ng_S2JU4kZ-VsVgGoYPo-SzZ4dc5j8zR&s=10");
     text-decoration-color: aqua;
     font-size: 25px;
     font-weight: bold;
     padding: 10px;
+    background-size: cover;
 }
 #title {
     background-color: skyblue;
     padding: 9px;
-    background-image: url(https://www.shutterstock.com/image-photo/textured-purple-background-subtle-gradient-260nw-2697588251.jpg);
+    background-image: url("https://www.shutterstock.com/image-photo/textured-purple-background-subtle-gradient-260nw-2697588251.jpg");
+    background-size: cover;
+}
+#foodright h4{
+    background-color: aqua;
+    text-align: center;
+}
+#foodright {
+    flex: 3;
+    background-color:aquamarine;
+}
+#artleft {
+    flex: 2;
+    background-color: pink;
+    font-size: 30px;
+    text-decoration: none;
+}
+#foodleft {
+    flex: 3;
+    background-color: tan;
+}
+#ha, #hah {
+    flex: 1;
+    margin: 3px;
+}
+#e, #d {
+    flex: 1;
+}
+#f, #g {
+    flex: 1;
+    margin: 3px;
+}
+#litleft {
+    background-color: green;
+}
+#litleft, #litright {
+    flex: 1;
+}
+#litright {
+    background-color: aqua;
+}
+#litright h4 {
+    background-color: aquamarine;
+}
+#q, #w {
+    flex: 1;
+}
+#landleft, #landright {
+    flex: 1;
+}
+#landleft {
+    background-color: white;
+}
+#landright {
+    background-color: red;
+}
+#landright h4 {
+    background-color: pink;
 }
