@@ -1,5 +1,5 @@
 html {
-    font-family: "Times New Roman";
+    font-family: "Arial";
     background-color: rgb(0,123, 255);
 }
 .container {
@@ -53,16 +53,28 @@ html {
 #foodright {
     flex: 3;
     background-color:aquamarine;
+    padding: 5px;
+    margin: 10px;
+    text-align: center;
 }
 #artleft {
     flex: 2;
     background-color: pink;
     font-size: 30px;
     text-decoration: none;
+    padding: 5px;
+    margin: 10px;
+    text-align: center;
 }
 #foodleft {
     flex: 3;
     background-color: tan;
+    padding: 5px;
+    margin: 10px;
+    text-align: center;
+}
+#foodleft a {
+    font-size: 30px;
 }
 #ha, #hah {
     flex: 1;
@@ -77,12 +89,21 @@ html {
 }
 #litleft {
     background-color: green;
+    padding: 5px;
+    margin: 10px;
+    text-align: center;
+}
+#litleft a {
+    font-size: 30px;
 }
 #litleft, #litright {
     flex: 1;
 }
 #litright {
     background-color: aqua;
+    padding: 5px;
+    margin: 10px;
+    text-align: center;
 }
 #litright h4 {
     background-color: aquamarine;
@@ -95,10 +116,20 @@ html {
 }
 #landleft {
     background-color: white;
+    padding: 5px;
+    margin: 10px;
+    text-align: center;
 }
 #landright {
     background-color: red;
+    padding: 5px;
+    margin: 10px;
+    text-align: center;
 }
 #landright h4 {
     background-color: pink;
+}
+.background {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6uEioSdaYZmL4MoaoibURO5Z3ng_S2JU4kZ-VsVgGoYPo-SzZ4dc5j8zR&s=10");
+    background-size: cover;
 }
