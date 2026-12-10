@@ -1,37 +1,49 @@
-<body>
+<!DOCTYPE html>
+<!-- WD Lesson 2.6: 
+     How can we create a website?
+     How can we add CSS to a web page? -->
+
+<!-- Resources 
+     https://slickplan.com/blog/types-of-website-structure 
+     https://www.w3schools.com/css/css_website_layout.asp
+     https://www.w3schools.com/css/default.asp 
+     https://www.w3schools.com/css/css_howto.asp
+-->
+<html>
+  <head>
+    <title>Sweden</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
     <div class = "background">
     <nav class = "container" id = "topnav">
-      <a href = "index.html">Homepage</a>
-      <a href = "food.html">Food</a>
-      <a href = "art.html">Art</a>
-      <a href = "literature.html">Literature</a>
-      <a href = "landmarks.html">Landmarks</a>
+      <a href = "index.html" class = "container">Homepage</a>
+      <a href = "food.html" class = "container">Food</a>
+      <a href = "art.html" class = "container">Art</a>
+      <a href = "literature.html" class = "container">Literature</a>
+      <a href = "landmarks.html" class = "container">Landmarks</a>
     </nav>
     <div class = "container" id = "title">
-      <h1>Folk Art</h1>
+      <h1>Fermented Foods</h1>
     </div>
-    <div class = "container">
-        <div class = "container">
-            <img src = "https://i.pinimg.com/736x/e5/83/19/e5831934615025363a55914c0c7d83d5.jpg" height = "650px" id = "u">
-        </div class = "container">
-        <div>
-            The following image
+    <div class = "container" id = "middlediv">
+        <div class = "card">
+            <img src = "https://i.pinimg.com/736x/e5/83/19/e5831934615025363a55914c0c7d83d5.jpg" height = "650px">
+            <p>Hi</p>
         </div>
-    </div>
-    <div>
-        <div class = "container"> 
-            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaco1u5Gi227YjFiizJJAwf7628r-V9l6eiq_KxrNQEA&s" height = "650px" id = "v">
+        <div class = "card">
+            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXszgXix3IKeLZ42F70FmiA-Lr8REHL-Ps-QREPrAH0GQ65GM4cm1dhtSB&s=10" height = "650px">
+            <p>Hi</p>
         </div>
-        <div>
-            The following image
+        <div class = "card">
+            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaco1u5Gi227YjFiizJJAwf7628r-V9l6eiq_KxrNQEA&s" height = "650px">
+            <p>Hi</p>
         </div>
     </div>
-    <div>
-        <div class = "container">
-            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXszgXix3IKeLZ42F70FmiA-Lr8REHL-Ps-QREPrAH0GQ65GM4cm1dhtSB&s=10" height = "650px" id = "w">
-        </div>
-        <div>
-            The following image
-        </div>
+    <div class = "container" id = "footer">
+        By: Justin Liu-Wang
+    </div> 
     </div>
-</body>
+  </body>
+</html>

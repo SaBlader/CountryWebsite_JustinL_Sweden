@@ -5,6 +5,20 @@ body {
 .container {
     display:flex;
 }
+.foodcontainer {
+    display:flex;
+}
+.card {
+    flex: 1;
+    margin: 20px;
+    border-radius: 40px;
+    flex-direction: row;
+    box-shadow: 5px 5px black;
+    text-align: center;
+}
+.card img {
+    padding: 0px;
+}
 #topnav a {
     flex: 1;
     background-color: yellow;
@@ -132,7 +146,4 @@ body {
 .background {
     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6uEioSdaYZmL4MoaoibURO5Z3ng_S2JU4kZ-VsVgGoYPo-SzZ4dc5j8zR&s=10");
     background-size: cover;
-}
-#u, #v, #w {
-    flex: 1;
 }
